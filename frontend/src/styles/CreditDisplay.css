@@ -1,0 +1,77 @@
+/* Styles pour l'affichage du solde de crédits */
+
+.credit-display {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.credit-display.loading {
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+}
+
+.credit-balance {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.credit-icon {
+  font-size: 24px;
+}
+
+.credit-amount {
+  font-size: 32px;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.credit-label {
+  font-size: 14px;
+  color: #718096;
+  font-weight: 500;
+}
+
+.trial-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #f0f4ff 0%, #f7f0ff 100%);
+  border: 1px solid #e9d8fd;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+}
+
+.trial-icon {
+  font-size: 16px;
+}
+
+.trial-text {
+  font-size: 13px;
+  color: #553c9a;
+  font-weight: 600;
+}
+
+.credit-warning {
+  background: #fff5f5;
+  border: 1px solid #fc8181;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #c53030;
+}
+
+.credit-warning a {
+  color: #c53030;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.credit-warning a:hover {
+  color: #9b2c2c;
+}
